@@ -4,12 +4,12 @@ public class MoveObject : MonoBehaviour
 {
     void Start()
     {
-        
+
     }
 
     void Update()
     {
-        transform.Rotate(0, 50 * Time.deltaTime, 0);
+        //transform.Rotate(0, 50 * Time.deltaTime, 0);
 
         float moveX = Input.GetAxis("Horizontal");
         float moveZ = Input.GetAxis("Vertical");   
